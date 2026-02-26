@@ -7,5 +7,5 @@ export default defineConfig({
   // ⬇️ GitHub Pagesのリポジトリ名に合わせて変更してください
   // 例: リポジトリが "recipe-finder" なら '/recipe-finder/'
   // ユーザーサイト (username.github.io) の場合は '/' でOK
-  base: '/recipe-finder/',
+  base: '/cookpad-shioda/',
 })
